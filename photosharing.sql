@@ -46,4 +46,4 @@ VALUES
  ('What nice sport', 3, 2),
  ('Nature is ours', 1, 7),
  ('cute baby', 3, 5),
- ('Love it!', 4, 1),
+ ('Love it!', 4, 1);
